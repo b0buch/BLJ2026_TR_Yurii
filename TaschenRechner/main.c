@@ -6,67 +6,49 @@
 
 
 int main() {
-
     int choice = 0;
-    int a = 0;
+    int anzahl = 0;
     double result = 0.0;
 
     do {
         printf("Waehlen Operator\n"
-           "1. +\n"
-           "2. -\n"
-           "3. *\n"
-           "4. /\n"
-           "5. Exponenten\n"
-           "6. Wurzeln\n"
-           "7. Fakultaet\n"
-           "0. Exit\n");
+            "1. +\n"
+            "2. -\n"
+            "3. *\n"
+            "4. /\n"
+            "5. Exponenten\n"
+            "6. Wurzeln\n"
+            "7. Fakultaet\n"
+            "0. Exit\n");
 
-        scanf("%d", &choice);
+        choice = read_int();
+
         switch (choice) {
             case 1:
-                a = input(choice);
-                result = basic_ops(a, choice);
-                printf("Zahlen: %d, result: %.2f\n", a, result);
-                break;
             case 2:
-                a = input(choice);
-                result = basic_ops(a, choice);
-                printf("Zahlen: %d, result: %.2f\n", a, result);
-                break;
             case 3:
-                a = input(choice);
-                result = basic_ops(a, choice);
-                printf("Zahlen: %d, result: %.2f\n", a, result);
-                break;
             case 4:
-                a = input(choice);
-                result = basic_ops(a, choice);
-                printf("Zahlen: %d, result: %.2f\n", a, result);
+                anzahl = input(choice);
+                result = basic_ops(anzahl, choice);
+                printf("Zahlen: %d, result: %g\n", anzahl, result);
                 break;
             case 5:
-                a = input(choice);
-                result = advanced_ops(a, choice);
-                printf("result: %.2f\n", result);
+                anzahl = input(choice);
+                result = advanced_ops(anzahl, choice);
+                printf("result: %g\n", result);
                 break;
             case 6:
-                result = advanced_ops(1, choice);
-                if (result < 1) {
-                    printf("result: %e\n", result);
-                }else {
-                    printf("result: %.2f\n", result);
-                }
-                break;
             case 7:
                 result = advanced_ops(1, choice);
-                printf("result: %.2f\n", result);
+                printf("result: %g\n", result);
                 break;
             case 0:
                 break;
             default:
                 printf("Ungueltige auswahl\n");
+                break;
         }
-    }while (choice != 0);
+    } while (choice != 0);
 
     printf("Exit.....");
 

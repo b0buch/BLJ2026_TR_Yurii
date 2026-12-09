@@ -2,50 +2,51 @@
 
 #include "basic_ops.h"
 
-double basic_ops(int a, int choice) {
-    double zahlen[a];
+#include "input.h"
+
+double basic_ops(int anzahl, int choice) {
+    double zahlen[anzahl];
     double result = 0.0;
 
     if (choice == 1) {
-        for (int i = 0; i < a; i++) {
+        for (int i = 0; i < anzahl; i++) {
             printf("%d Zahl: ", i + 1);
-            scanf("%lf", &zahlen[i]);
+            zahlen[i] = read_double();
         }
-        for (int i = 0; i < a; i++) {
+        for (int i = 0; i < anzahl; i++) {
             result = result + zahlen[i];
         }
-    }else if (choice == 2) {
-        for (int i = 0; i < a; i++) {
+    } else if (choice == 2) {
+        for (int i = 0; i < anzahl; i++) {
             printf("%d Zahl: ", i + 1);
-            scanf("%lf", &zahlen[i]);
+            zahlen[i] = read_double();
         }
         result = zahlen[0];
-        for (int i = 0; i < a-1; i++) {
+        for (int i = 0; i < anzahl - 1; i++) {
             result = result - zahlen[i + 1];
         }
-    }else if (choice == 3) {
-        for (int i = 0; i < a; i++) {
+    } else if (choice == 3) {
+        for (int i = 0; i < anzahl; i++) {
             printf("%d Zahl: ", i + 1);
-            scanf("%lf", &zahlen[i]);
+            zahlen[i] = read_double();
         }
         result = zahlen[0];
-        for (int i = 0; i < a-1; i++) {
+        for (int i = 0; i < anzahl - 1; i++) {
             result = result * zahlen[i + 1];
         }
-    }else if (choice == 4) {
-        for (int i = 0; i < a; i++) {
+    } else if (choice == 4) {
+        for (int i = 0; i < anzahl; i++) {
             printf("%d Zahl: ", i + 1);
-            scanf("%lf", &zahlen[i]);
-            if (zahlen[0] == 0) {
-                return result = 0;
-            }
+
+            zahlen[i] = read_double();
+
             if (i > 0 && zahlen[i] == 0) {
-                    printf("Error\n");
-                    i--;
+                printf("Division durch 0 nicht moeglich\n");
+                i--;
             }
         }
         result = zahlen[0];
-        for (int i = 0; i < a-1; i++) {
+        for (int i = 0; i < anzahl - 1; i++) {
             result = result / zahlen[i + 1];
         }
     }
