@@ -38,7 +38,7 @@ int read_int(void) {
 
     while (1) {
         ok = scanf("%d", &zahl);
-        while ((c = getchar()) != '\n' && c != EOF); // буфер чистится ВСЕГДА
+        while ((c = getchar()) != '\n' && c != EOF);
 
         if (ok == 1) {
             return zahl;
@@ -54,7 +54,7 @@ double read_double(void) {
 
     while (1) {
         ok = scanf("%lf", &zahl);
-        while ((c = getchar()) != '\n' && c != EOF); // буфер чистится ВСЕГДА
+        while ((c = getchar()) != '\n' && c != EOF);
 
         if (ok == 1) {
             return zahl;
