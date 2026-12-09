@@ -7,4 +7,5 @@ add_executable(TaschenRechner
         advanced_ops.c
         basic_ops.c
         input.c
-        main.c)
+        main.c
+        basic_ops.h)
