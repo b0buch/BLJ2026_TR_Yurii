@@ -8,4 +8,6 @@ add_executable(TaschenRechner
         basic_ops.c
         input.c
         main.c
-        basic_ops.h)
+        basic_ops.h
+        geometrie_ops.h
+        geometrie_ops.c)
