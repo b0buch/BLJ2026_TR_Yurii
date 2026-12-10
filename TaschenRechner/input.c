@@ -62,3 +62,16 @@ double read_double(void) {
         printf("Ungueltige Eingabe, bitte eine Zahl eingeben: ");
     }
 }
+
+double read_non_negative(double zahl) {
+        while (zahl < 0) {
+            printf("Negative Zahl nicht moeglich\n");
+            printf("Zahl: ");
+            zahl = read_double();
+        }
+    return zahl;
+    }
+
+
+
+
