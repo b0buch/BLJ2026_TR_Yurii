@@ -6,7 +6,7 @@
 #include "geometrie_ops.h"
 
 
-int main() {
+int main(void) {
     int hauptwahl = 0;
     int geoWahl = 0;
     int formWahl = 0;

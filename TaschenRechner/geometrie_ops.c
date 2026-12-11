@@ -4,10 +4,10 @@
 
 #include "input.h"
 
-double geometrie_ops(int FlaecheVolumen, int choice) {
-    double result;
+double geometrie_ops(int flaecheVolumen, int choice) {
+    double result = 0.0;
 
-    if (FlaecheVolumen == 1) {
+    if (flaecheVolumen == 1) {
         if (choice == 1) {
             printf("Radius: ");
             double radius = read_double();
@@ -55,7 +55,7 @@ double geometrie_ops(int FlaecheVolumen, int choice) {
 
             result = (seite1 + seite2) / 2 * hoehe;
         }
-    } else if (FlaecheVolumen == 2) {
+    } else if (flaecheVolumen == 2) {
         if (choice == 1) {
             printf("Radius: ");
             double radius = read_double();

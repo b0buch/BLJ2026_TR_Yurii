@@ -5,6 +5,9 @@
 #include "input.h"
 
 double basic_ops(int anzahl, int choice) {
+    if (anzahl <= 0) {
+        return 0;
+    }
     double zahlen[anzahl];
     double result = 0.0;
 
