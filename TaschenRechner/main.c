@@ -12,7 +12,7 @@ int main() {
     int formWahl = 0;
     int anzahl = 0;
     double result = 0.0;
-    int FlaecheVolumen = 0;
+    int flaecheVolumen = 0;
 
     do {
         printf("1. Algebra\n"
@@ -78,7 +78,7 @@ int main() {
 
                 switch (geoWahl) {
                     case 1:
-                        FlaecheVolumen = 1;
+                        flaecheVolumen = 1;
 
                         printf("1. Kreis\n"
                             "2. Quadrat\n"
@@ -92,23 +92,23 @@ int main() {
 
                         switch (formWahl) {
                             case 1:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Flaeche von Kreis: %g\n", result);
                                 break;
                             case 2:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Flaeche von Quadrat: %g\n", result);
                                 break;
                             case 3:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Flaeche von Rechteck: %g\n", result);
                                 break;
                             case 4:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Flaeche von Dreieck: %g\n", result);
                                 break;
                             case 5:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Flaeche von Trapez: %g\n", result);
                                 break;
                             case 6:
@@ -122,7 +122,7 @@ int main() {
                         }
                         break;
                     case 2:
-                        FlaecheVolumen = 2;
+                        flaecheVolumen = 2;
 
                         printf("1. Kugel\n"
                             "2. Wuerfel\n"
@@ -136,23 +136,23 @@ int main() {
 
                         switch (formWahl) {
                             case 1:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Volumen von Kugel: %g\n", result);
                                 break;
                             case 2:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Volumen von Wuerfel: %g\n", result);
                                 break;
                             case 3:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Volumen von Quader: %g\n", result);
                                 break;
                             case 4:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Volumen von Zylinder: %g\n", result);
                                 break;
                             case 5:
-                                result = geometrie_ops(FlaecheVolumen, formWahl);
+                                result = geometrie_ops(flaecheVolumen, formWahl);
                                 printf("Volumen von Kegel: %g\n", result);
                                 break;
                             case 6:
@@ -175,8 +175,7 @@ int main() {
                         break;
                 }
             } while (geoWahl != 3);
-        }
-        else{
+        } else {
             printf("Ungueltige auswahl\n");
         }
     } while (hauptwahl != 0);

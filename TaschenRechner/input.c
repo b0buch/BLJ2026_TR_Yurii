@@ -23,9 +23,6 @@ int input(int choice) {
                 printf("Ungueltige Zahl\n");
             }
         }
-    } else {
-        printf("Ungueltige Zahl\n");
-        anzahl = 0;
     }
     return anzahl;
 }
@@ -64,14 +61,10 @@ double read_double(void) {
 }
 
 double read_non_negative(double zahl) {
-        while (zahl < 0) {
-            printf("Negative Zahl nicht moeglich\n");
-            printf("Zahl: ");
-            zahl = read_double();
-        }
-    return zahl;
+    while (zahl < 0) {
+        printf("Negative Zahl nicht moeglich\n");
+        printf("Zahl: ");
+        zahl = read_double();
     }
-
-
-
-
+    return zahl;
+}
